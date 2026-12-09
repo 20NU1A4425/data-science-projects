@@ -18,4 +18,4 @@ My live Data Science projects - Python, SQL, Power BI - With full documentation 
 
 **Files:**
 - roi_analysis_live.csv - Final data
-- ROI_Dashboard.png - Dashboard screenshot
+- ROI Power BI dashboard.png - Dashboard screenshot
