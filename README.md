@@ -19,3 +19,6 @@ My live Data Science projects - Python, SQL, Power BI - With full documentation 
 **Files:**
 - roi_analysis_live.csv - Final data
 - ROI Power BI dashboard.png - Dashboard screenshot
+
+**Tableau Public Live Link:** https://public.tableau.com/app/profile/seeram.ruth.praisy/viz/AICareerROITracker/Dashboard1
+Power BI + Tableau - Both dashboards done
